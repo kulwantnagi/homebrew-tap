@@ -5,6 +5,8 @@ Homebrew formulae by Kulwant Nagi / AI Growth Skool.
 ## Install
 
 ```bash
+brew tap kulwantnagi/tap
+brew trust --formula kulwantnagi/tap/ags-image-cli   # newer Homebrew asks you to trust third-party taps
 brew install kulwantnagi/tap/ags-image-cli
 ```
 
